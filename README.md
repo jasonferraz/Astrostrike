@@ -36,7 +36,7 @@ Jogo arcade espacial 2D desenvolvido em **Python** e **Pygame**, com progressão
 ## ▶️ Como executar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/astrostrike.git
-cd astrostrike
+git clone [https://github.com/jasonferraz/Astrostrike.git](https://github.com/jasonferraz/Astrostrike.git)
+cd Astrostrike
 pip install -r requirements.txt
 python main.py
